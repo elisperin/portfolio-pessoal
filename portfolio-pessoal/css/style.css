@@ -1,0 +1,315 @@
+
+@font-face{
+    font-family: Titulo;
+    /* Para usar o arquivo baixado: src: url("../fonts/PlayfairDisplay-Regular.ttf"); */
+    src:local("Georgia"), local("Liberation Serif");
+}
+
+@font-face{
+    font-family: Texto;
+    /* Para usar o arquivo baixado: src: url("../fonts/Poppins-Regular.ttf"); */
+    src:local("Arial"), local("Liberation Sans");
+}
+
+/* Box Model */
+*{
+    box-sizing: border-box;
+}
+
+
+body{
+    margin: 0;
+    background-color: #FFFDF5;
+    color: rgb(73, 59, 64);
+    font-family: Texto, Arial, sans-serif;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* seletores agrupados */
+h1, h2, h3{
+    font-family: Titulo, Georgia, serif;
+    color: #493B40;
+}
+
+h1{
+    font-size: 48px;
+    margin: 12px 0;
+}
+
+h2{
+    font-size: 32px;
+    margin: 12px 0 24px;
+}
+
+h3{
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+p{
+    margin: 14px 0;
+}
+
+header{
+    background-color: #FAD5E1;
+    padding: 20px 8px;
+    border-bottom: 1px solid #EE9DB8;
+}
+
+/* seletor encadeado */
+nav a{
+    color: #493B40;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #953D63;
+    background-color: #FFFDF5;
+}
+
+/* seletor de ID */
+#inicio{
+    padding: 38px 18px 42px;
+}
+
+.hero{
+    background: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0)),
+                linear-gradient(#FAD5E1, #F8D0DE);
+}
+
+.hero p{
+    max-width: 650px;
+    margin: 14px auto;
+}
+
+/* Imagens responsivas */
+.perfil{
+    width: 300px;
+    max-width: 85%;
+    height: auto;
+    display: block;
+    margin: 22px auto;
+    border: 8px solid #FFFDF5;
+    /* Aula 08 - rotate */
+    transform: rotate(-2deg);
+    box-shadow: 0 3px 10px rgba(73, 59, 64, 0.15);
+}
+
+.estrela{
+    color: #92506B;
+    font-size: 32px;
+    animation: brilhar 2s ease-in-out infinite alternate;
+}
+
+@keyframes brilhar{
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.2) rotate(10deg);
+    }
+}
+
+ 
+.botao{
+    display: block;
+    width: 250px;
+    max-width: 100%;
+    margin: 12px auto;
+    padding: 12px;
+    background: linear-gradient(#F5B5CB, #EE9DB8);
+    color: #493B40;
+    border: 1px solid currentColor;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* translate*/
+.botao:hover{
+    transform: translate(0, -3px);
+    background: #FAD5E1;
+}
+
+.secao{
+    padding: 40px 6%;
+    border-bottom: 1px solid #F0E2D9;
+}
+
+.legenda{
+    font-size: 12px;
+    color: #834260;
+    font-weight: bold;
+}
+
+.rosa{
+    background-color: #FAD5E1;
+}
+
+.amarelo{
+    background-color: #F9EDB0;
+}
+
+/* colunas de texto */
+.texto-colunas{
+    max-width: 820px;
+    margin: 0 auto;
+    column-count: 2;
+    column-width: 260px;
+    column-gap: 35px;
+    text-align: left;
+}
+
+.texto-colunas p{
+    margin: 0 0 16px;
+}
+
+
+.card{
+    max-width: 800px;
+    background-color: #FFFDF5;
+    padding: 20px;
+    margin: 16px auto;
+    border: 1px solid #E5C7CF;
+    box-shadow: 0 2px 8px rgba(73, 59, 64, 0.07);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translate(0, -2px);
+}
+
+.projeto{
+    background-color: #FFF6E1;
+}
+
+.print-principal{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 18px auto;
+    border: 1px solid #E5C7CF;
+}
+
+.print-menor{
+    width: 30%;
+    max-width: 100%;
+    height: auto;
+    margin: 1%;
+    border: 1px solid #E5C7CF;
+}
+
+
+.certificado:nth-child(even){
+    background-color: #FAD5E1;
+}
+
+.certificado:nth-child(odd){
+    background-color: #F9EDB0;
+}
+
+/* seletor de atributo */
+a[href^="https"]{
+    color: #793A55;
+}
+
+.certificado a{
+    color: #793A55;
+    transition: 0.3s;
+}
+
+.certificado a:hover{
+    color: #493B40;
+}
+
+.faixa{
+    padding: 24px 12px;
+    border-bottom: 1px solid #D9C77A;
+}
+
+
+.galeria{
+    max-width: 820px;
+    margin: 22px auto;
+}
+
+.galeria img{
+    width: 29%;
+    max-width: 230px;
+    height: auto;
+    margin: 1%;
+    border: 5px solid #FFFDF5;
+    transition: 0.3s;
+}
+
+.galeria img:hover{
+    transform: scale(1.04);
+}
+
+.galeria .poster{
+    max-width: 180px;
+}
+
+.foto-viagem{
+    width: 300px;
+    max-width: 90%;
+    height: auto;
+    border: 5px solid #FAD5E1;
+    transition: 0.3s;
+}
+
+.foto-viagem:hover{
+    transform: scale(1.04);
+}
+
+/* borda personalizada por imagem */
+.frase-especial{
+    max-width: 620px;
+    margin: 20px auto;
+    padding: 25px 12px;
+    background-color: #FFFDF5;
+    border: 10px solid #EE9DB8;
+    border-image: url("../images/decoracao/borda.png") 10 stretch;
+}
+
+
+footer{
+    background: linear-gradient(#F9EDB0, #F5E58C);
+    padding: 24px 12px;
+    color: #493B40;
+}
+
+/* Paged Media */
+@page{
+    size: A4 portrait;
+    margin: 2cm;
+}
+
+@media print{
+    header, nav, .botao, .estrela, .impressao{
+        display: none;
+    }
+
+    body, .hero, .rosa, .amarelo, .card, .frase-especial, footer{
+        background: white;
+        color: black;
+    }
+
+    .card, .perfil{
+        box-shadow: none;
+        transform: none;
+    }
+
+    .secao{
+        padding: 12px 0;
+    }
+
+    .texto-colunas{
+        column-count: 1;
+    }
+
+    .galeria img{
+        max-width: 120px;
+    }
+}
