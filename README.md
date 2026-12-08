@@ -5,7 +5,7 @@
 
 Este portfólio foi desenvolvido como projeto final da disciplina de Linguagem de Marcação, no curso de Desenvolvimento de Sistemas do SENAI.
 
-O objetivo é apresentar minha trajetória acadêmica, meus projetos, habilidades, certificados, interesses pessoais e objetivos para o futuro, unindo tecnologia, criatividade e identidade visual.
+O objetivo é apresentar minha trajetória acadêmica, meus projetos, habilidades, certificados, interesses pessoais e objetivos para o futuro, unindo tecnologia, criatividade e identidade visual
 
 ## Tecnologias e ferramentas utilizadas
 
